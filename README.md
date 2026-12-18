@@ -192,6 +192,8 @@ The PHP admin panel requires a local server (OpenServer, XAMPP, `php -S`) and My
 
 **SK-Classic** is a furniture factory website with a PHP/MySQL admin panel, product catalog, favorites, quote cart, lead forms, and homepage slider management. The frontend is vanilla HTML/CSS/JS; images are served as WebP with responsive thumbnails and multi-URL fallbacks. SEO, sitemap, and Core Web Vitals optimizations (critical CSS, deferred stylesheets, CLS skeletons) are built in. Admin publishes catalog snapshots to JS/API for the static frontend.
 
+Author: [Pavel (Drikkii)](https://github.com/Drikkii), full-stack JS/TS developer.
+
 ---
 
 ## Русская версия (Russian version)
